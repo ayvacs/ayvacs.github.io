@@ -16,8 +16,10 @@ const nextConfig: NextConfig = {
         }
         : {}),
     experimental: {
-        agentFeedback: true,
+        agentFeedback: false,
+        agentUpgrade: false
     },
+    agentRules: false,
     cacheComponents: isPagesExport ? false : true,
     partialPrefetching: isPagesExport ? false : true,
     turbopack: {
