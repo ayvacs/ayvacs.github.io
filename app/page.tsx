@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import ParticlesBackground from "./components/ParticlesBackground";
 import SocialLinks from "./components/SocialLinks";
@@ -163,6 +164,16 @@ export default function Home() {
                       >
                         <div className="project-details-inner">
                           <div className="project-details">
+                            {project.banner && (
+                              <Image
+                                className="project-banner"
+                                src={project.banner}
+                                alt={`${project.name} banner image`}
+                                width={1200}
+                                height={400}
+                                unoptimized
+                              />
+                            )}
                             <p className="project-description">
                               {project.description}
                             </p>

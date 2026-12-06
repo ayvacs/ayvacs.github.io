@@ -486,6 +486,14 @@ a:focus-visible,
   line-height: 1.7;
 }
 
+.project-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 16px;
+  border-radius: 8px;
+}
+
 .project-repo-link {
   display: inline-flex;
   align-items: center;

@@ -5,6 +5,7 @@ type Project = {
     description: string;
     url: string;
     license: string;
+    banner?: string;
     link?: {
         label: string;
         url: string;
@@ -19,6 +20,7 @@ const projects: readonly Project[] = [
         description: "A fast, informative, and beautiful Pokédex viewer built with Next.js and PokéAPI.",
         url: "https://github.com/ayvacs/dex",
         license: "the Unlicense",
+        banner: "https://raw.githubusercontent.com/ayvacs/dex/main/public/banner.png",
         link: {
             label: "Open website",
             url: "https://ayvacs.com/dex/"
@@ -31,6 +33,7 @@ const projects: readonly Project[] = [
         description: "Java 17 library for generating and validating Time-based One-Time Passwords as specified by RFC 6238 and RFC 4226.",
         url: "https://github.com/ayvacs/jotp",
         license: "the Unlicense",
+        banner: "https://raw.githubusercontent.com/ayvacs/jotp/refs/heads/main/assets/banner.png",
         link: {
             label: "View documentation",
             url: "https://ayvacs.com/jotp/"
@@ -43,6 +46,7 @@ const projects: readonly Project[] = [
         description: "An infinitely long, increasingly difficult, train robbery game made for the 2026 3x3x3 Game Jam. Fight your way car-by-car using WASD and IJKL before the passengers strike!",
         url: "https://github.com/ayvacs/infinite-express",
         license: "the Unlicense",
+        banner: "https://raw.githubusercontent.com/ayvacs/infinite-express/refs/heads/main/branding/gh-banner.png",
         link: {
             label: "Play online",
             url: "https://ayvacs.itch.io/infinite-express"
@@ -96,7 +100,7 @@ const projects: readonly Project[] = [
         year: 2022,
         name: "GameBoy Online",
         language: "JavaScript",
-        description: "I Built the user interface (GUI) for a browser-based Game Boy Advance emulator, a fork of an existing open-source project. I continue to maintain the public repository (300+ stars, 200+ forks), handling issues and pull requests from open-source contributors and incorporating their feedback, and handling web development via GitHub Pages.",
+        description: "I built the graphical user interface for a browser-based Game Boy Advance emulator, a fork of an existing open-source project. I continue to maintain the public repository (300+ stars, 200+ forks), handling issues and pull requests from open-source contributors and incorporating their feedback, and handling web development via GitHub Pages.",
         url: "https://github.com/ayvacs/gba.js.org",
         license: "MIT",
         link: {
@@ -111,6 +115,7 @@ const projects: readonly Project[] = [
         description: "A cross-platform extension that adds a button to pop out videos using the Picture-in-Picture API.",
         url: "https://github.com/ayvacs/simple-pip",
         license: "MIT",
+        banner: "https://raw.githubusercontent.com/ayvacs/simple-pip/main/assets/screenshot.png",
         link: {
             label: "Open website",
             url: "https://simple-pip.js.org/"
