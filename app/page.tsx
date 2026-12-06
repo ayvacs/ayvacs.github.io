@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import ParticlesBackground from "./components/ParticlesBackground";
 import SocialLinks from "./components/SocialLinks";
+import papers from "./papers";
 import projects from "./projects";
 import sections, { sectionIds, type SectionId } from "./sections";
 
@@ -99,16 +100,17 @@ export default function Home() {
       <main className="main-content">
         {sectionIds.map((id) => {
           const section = sections[id];
+          const isListingSection = id === "projects" || id === "research-papers";
 
           return (
             <section
-              className={`intro-panel${id === "projects" ? " projects-panel" : ""}`}
+              className={`intro-panel${isListingSection ? " projects-panel" : ""}`}
               id={id}
               key={id}
               aria-labelledby={`${id}-heading`}
             >
               <div
-                className={`intro-copy${id === "projects" ? " projects-intro" : ""}`}
+                className={`intro-copy${isListingSection ? " projects-intro" : ""}`}
               >
                 {"eyebrow" in section && (
                   <p className="eyebrow">{section.eyebrow}</p>
@@ -192,6 +194,25 @@ export default function Home() {
                         </div>
                       </div>
                     </div>
+                  ))}
+                </div>
+              )}
+              {id === "research-papers" && (
+                <div className="project-list paper-list">
+                  {papers.map((paper) => (
+                    <a
+                      className="project-row paper-row"
+                      href={paper.url}
+                      key={paper.title}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <span className="project-year">{paper.date}</span>
+                      <span className="project-name paper-name">{paper.title}</span>
+                      <span className="paper-external-mark" aria-hidden="true">
+                        ↗
+                      </span>
+                    </a>
                   ))}
                 </div>
               )}

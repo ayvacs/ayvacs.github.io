@@ -93,6 +93,18 @@ const projects: readonly Project[] = [
         license: "the Unlicense",
     },
     {
+        year: 2022,
+        name: "GameBoy Online",
+        language: "JavaScript",
+        description: "I Built the user interface (GUI) for a browser-based Game Boy Advance emulator, a fork of an existing open-source project. I continue to maintain the public repository (300+ stars, 200+ forks), handling issues and pull requests from open-source contributors and incorporating their feedback, and handling web development via GitHub Pages.",
+        url: "https://github.com/ayvacs/gba.js.org",
+        license: "MIT",
+        link: {
+            label: "Play online",
+            url: "https://gba.js.org/"
+        }
+    },
+    {
         year: 2021,
         name: "Simple Picture-in-Picture",
         language: "JavaScript",

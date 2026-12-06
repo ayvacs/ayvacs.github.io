@@ -6,7 +6,7 @@ type SectionContent = {
     note?: string;
 };
 
-const sections: Record<"about-me" | "projects", SectionContent> = {
+const sections: Record<"about-me" | "projects" | "research-papers", SectionContent> = {
     "about-me": {
         label: "about me",
         title: "hello, i'm ayvacs",
@@ -18,6 +18,10 @@ const sections: Record<"about-me" | "projects", SectionContent> = {
     projects: {
         label: "projects",
         title: "Projects"
+    },
+    "research-papers": {
+        label: "research",
+        title: "Research Papers"
     },
 };
 
