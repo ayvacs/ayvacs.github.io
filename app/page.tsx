@@ -171,6 +171,8 @@ export default function Home() {
                                 alt={`${project.name} banner image`}
                                 width={1200}
                                 height={400}
+                                loading="eager"
+                                fetchPriority="low"
                                 unoptimized
                               />
                             )}
