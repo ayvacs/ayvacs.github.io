@@ -150,7 +150,7 @@ a:focus-visible,
 
 .site-nav {
   display: flex;
-  width: min(100%, 240px);
+  width: min(100%, 360px);
   flex-direction: column;
   gap: 8px;
 }
@@ -163,16 +163,16 @@ a:focus-visible,
 
 .nav-item {
   display: flex;
-  min-height: 48px;
+  min-height: 76px;
   align-items: center;
-  gap: 14px;
-  padding: 0 16px;
+  gap: 18px;
+  padding: 0 20px;
   border: 0;
   border-radius: 8px;
   background: transparent;
   color: var(--color-sidebar-muted);
   cursor: pointer;
-  font-size: 15px;
+  font-size: clamp(24px, 2.4vw, 36px);
   text-align: left;
   text-decoration: none;
   transition:
@@ -190,9 +190,9 @@ a:focus-visible,
 }
 
 .nav-indicator {
-  width: 6px;
-  height: 6px;
-  flex: 0 0 6px;
+  width: 8px;
+  height: 8px;
+  flex: 0 0 8px;
   border-radius: 50%;
   background: transparent;
 }
@@ -213,7 +213,7 @@ a:focus-visible,
 .external-mark {
   margin-left: auto;
   color: var(--color-sidebar-external);
-  font-size: 16px;
+  font-size: 22px;
   transition:
     color 160ms ease,
     transform 160ms ease;
@@ -434,21 +434,6 @@ a:focus-visible,
   color: var(--color-sidebar-hover);
 }
 
-.projects-panel .panel-index {
-  position: static;
-  align-self: flex-end;
-  margin-top: -8px;
-}
-
-.panel-index {
-  position: absolute;
-  right: 30px;
-  bottom: 27px;
-  color: var(--color-text-index);
-  font-size: 9px;
-  letter-spacing: 1.2px;
-}
-
 /* ========================================
    TABLET RESPONSIVENESS
 ======================================== */
@@ -517,11 +502,11 @@ a:focus-visible,
   }
 
   .nav-item {
-    min-height: 42px;
+    min-height: 50px;
     justify-content: center;
     gap: 8px;
     padding: 0 10px;
-    font-size: 13px;
+    font-size: 16px;
   }
 
   .site-links .nav-item {
@@ -529,9 +514,9 @@ a:focus-visible,
   }
 
   .nav-indicator {
-    width: 5px;
-    height: 5px;
-    flex-basis: 5px;
+    width: 6px;
+    height: 6px;
+    flex-basis: 6px;
   }
 
   .blog-link {
@@ -610,11 +595,6 @@ a:focus-visible,
     margin-top: 28px;
   }
 
-  .panel-index {
-    right: auto;
-    bottom: 29px;
-    left: 28px;
-  }
 }
 
 /* ========================================
