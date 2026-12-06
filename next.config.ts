@@ -1,20 +1,33 @@
 import type { NextConfig } from "next";
 
+const isPagesExport = process.env.PAGES_EXPORT === "true";
+const pagesBasePath = isPagesExport
+    ? (process.env.PAGES_BASE_PATH ?? "")
+    : "";
+
 const nextConfig: NextConfig = {
-  /* config options here */
-  experimental: {
-    agentFeedback: true,
-  },
-  cacheComponents: true,
-  partialPrefetching: true,
-  turbopack: {
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
+    ...(isPagesExport
+        ? {
+            output: "export",
+            basePath: pagesBasePath,
+            assetPrefix: pagesBasePath,
+            cacheComponents: false,
+            partialPrefetching: false,
+        }
+        : {}),
+    experimental: {
+        agentFeedback: true,
     },
-  },
+    cacheComponents: isPagesExport ? false : true,
+    partialPrefetching: isPagesExport ? false : true,
+    turbopack: {
+        rules: {
+            "*.css": {
+                loaders: ["@tailwindcss/turbopack"],
+                as: "*.css",
+            },
+        },
+    },
 };
 
 export default nextConfig;

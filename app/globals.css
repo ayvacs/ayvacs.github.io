@@ -101,11 +101,27 @@ a:focus-visible,
 ======================================== */
 
 .site-shell {
+  position: relative;
   display: grid;
   min-height: 100vh;
   min-height: 100svh;
   grid-template-columns: 30% minmax(0, 1fr);
   align-items: start;
+}
+
+.particles-background {
+  position: fixed;
+  z-index: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 30%;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.particles-background canvas {
+  display: block;
 }
 
 /* ========================================
@@ -114,6 +130,7 @@ a:focus-visible,
 
 .sidebar {
   position: sticky;
+  z-index: 1;
   top: 0;
   display: flex;
   height: 100vh;
@@ -259,6 +276,8 @@ a:focus-visible,
 ======================================== */
 
 .main-content {
+  position: relative;
+  z-index: 1;
   display: flex;
   min-width: 0;
   flex-direction: column;
@@ -285,7 +304,7 @@ a:focus-visible,
   padding: clamp(36px, 6vw, 76px);
   border: 1px solid var(--color-border);
   border-radius: 12px;
-  background: var(--color-surface);
+  background: transparent;
   scroll-margin-top: 0;
 }
 
@@ -443,6 +462,10 @@ a:focus-visible,
     grid-template-columns: 34% minmax(0, 1fr);
   }
 
+  .particles-background {
+    left: 34%;
+  }
+
   .sidebar {
     padding-right: 22px;
     padding-left: 22px;
@@ -475,6 +498,10 @@ a:focus-visible,
     min-height: 100svh;
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto 1fr;
+  }
+
+  .particles-background {
+    left: 50%;
   }
 
   .sidebar {

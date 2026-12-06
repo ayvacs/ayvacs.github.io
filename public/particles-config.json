@@ -1,0 +1,54 @@
+{
+    "particles": {
+        "number": {
+            "value": 55,
+            "density": {
+                "enable": true,
+                "value_area": 900
+            }
+        },
+        "color": {
+            "value": "#a78bfa"
+        },
+        "shape": {
+            "type": "circle"
+        },
+        "opacity": {
+            "value": 0.45,
+            "random": true
+        },
+        "size": {
+            "value": 2,
+            "random": true
+        },
+        "line_linked": {
+            "enable": true,
+            "distance": 150,
+            "color": "#7c6db1",
+            "opacity": 0.24,
+            "width": 1
+        },
+        "move": {
+            "enable": true,
+            "speed": 0.6,
+            "direction": "none",
+            "random": false,
+            "straight": false,
+            "out_mode": "out",
+            "bounce": false
+        }
+    },
+    "interactivity": {
+        "detect_on": "canvas",
+        "events": {
+            "onhover": {
+                "enable": false
+            },
+            "onclick": {
+                "enable": false
+            },
+            "resize": true
+        }
+    },
+    "retina_detect": true
+}

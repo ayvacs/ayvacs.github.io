@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import ParticlesBackground from "./components/ParticlesBackground";
 import SocialLinks from "./components/SocialLinks";
 import projects from "./projects";
 import sections, { sectionIds, type SectionId } from "./sections";
@@ -38,6 +39,7 @@ export default function Home() {
 
   return (
     <div className="site-shell">
+      <ParticlesBackground />
       <aside className="sidebar">
         <a
           className="wordmark"
