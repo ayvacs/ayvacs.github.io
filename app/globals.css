@@ -382,17 +382,18 @@ a:focus-visible,
 
 .project-row {
   display: grid;
+  width: 100%;
   min-height: 56px;
   grid-template-columns: 58px minmax(0, 1fr) 112px 10px;
   align-items: center;
   gap: 12px;
   padding: 8px 14px;
+  border: 0;
+  background: transparent;
   cursor: pointer;
-  list-style: none;
-}
-
-.project-row::-webkit-details-marker {
-  display: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
 }
 
 .project-year {
@@ -424,8 +425,24 @@ a:focus-visible,
   transition: transform 160ms ease;
 }
 
-.project-item[open] .project-chevron {
+.project-item.is-open .project-chevron {
   transform: rotate(225deg);
+}
+
+.project-details-shell {
+  display: grid;
+  grid-template-rows: 0fr;
+  overflow: hidden;
+  transition: grid-template-rows 300ms ease;
+}
+
+.project-item.is-open .project-details-shell {
+  grid-template-rows: 1fr;
+}
+
+.project-details-inner {
+  min-height: 0;
+  overflow: hidden;
 }
 
 .project-details {
@@ -443,7 +460,6 @@ a:focus-visible,
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  margin-top: 12px;
   color: var(--color-accent);
   font-size: 12px;
   text-decoration: none;
@@ -451,6 +467,19 @@ a:focus-visible,
 
 .project-repo-link:hover {
   color: var(--color-sidebar-hover);
+}
+
+.project-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.project-license {
+  color: var(--color-text-subtle);
+  font-size: 11px;
+  white-space: nowrap;
 }
 
 /* ========================================
@@ -547,10 +576,24 @@ a:focus-visible,
   }
 
   .blog-link {
-    align-self: flex-start;
+    position: relative;
+    width: 100%;
+    align-self: center;
+    justify-content: center;
     min-height: 36px;
     margin: 4px 0 0;
-    padding-left: 10px;
+    padding: 0 10px;
+  }
+
+  .blog-link .nav-indicator {
+    position: absolute;
+    left: 10px;
+  }
+
+  .blog-link .external-mark {
+    position: absolute;
+    right: 10px;
+    margin-left: 0;
   }
 
   .social-links {
@@ -596,6 +639,10 @@ a:focus-visible,
 
   .project-details {
     padding-left: 59px;
+  }
+
+  .project-actions {
+    flex-wrap: wrap;
   }
 
   .intro-copy {

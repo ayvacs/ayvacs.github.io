@@ -8,6 +8,19 @@ import sections, { sectionIds, type SectionId } from "./sections";
 
 export default function Home() {
   const [activeSection, setActiveSection] = useState<SectionId>("about-me");
+  const [openProjects, setOpenProjects] = useState<Set<string>>(new Set());
+
+  const toggleProject = (name: string) => {
+    setOpenProjects((current) => {
+      const next = new Set(current);
+      if (next.has(name)) {
+        next.delete(name);
+      } else {
+        next.add(name);
+      }
+      return next;
+    });
+  };
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -121,8 +134,17 @@ export default function Home() {
               {id === "projects" && (
                 <div className="project-list">
                   {projects.map((project) => (
-                    <details className="project-item" key={project.name}>
-                      <summary className="project-row">
+                    <div
+                      className={`project-item${openProjects.has(project.name) ? " is-open" : ""}`}
+                      key={project.name}
+                    >
+                      <button
+                        type="button"
+                        className="project-row"
+                        aria-expanded={openProjects.has(project.name)}
+                        aria-controls={`${project.name}-details`}
+                        onClick={() => toggleProject(project.name)}
+                      >
                         <span className="project-year">{project.year}</span>
                         <span className="project-name">{project.name}</span>
                         <span className="project-language">
@@ -132,21 +154,44 @@ export default function Home() {
                           className="project-chevron"
                           aria-hidden="true"
                         />
-                      </summary>
-                      <div className="project-details">
-                        <p className="project-description">
-                          {project.description}
-                        </p>
-                        <a
-                          className="project-repo-link"
-                          href={project.url}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                          View repository <span aria-hidden="true">↗</span>
-                        </a>
+                      </button>
+                      <div
+                        className="project-details-shell"
+                        id={`${project.name}-details`}
+                      >
+                        <div className="project-details-inner">
+                          <div className="project-details">
+                            <p className="project-description">
+                              {project.description}
+                            </p>
+                            <div className="project-actions">
+                              {project.link && (
+                                <a
+                                  className="project-repo-link"
+                                  href={project.link.url}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                >
+                                  {project.link.label}
+                                  <span aria-hidden="true">↗</span>
+                                </a>
+                              )}
+                              <a
+                                className="project-repo-link"
+                                href={project.url}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                              >
+                                View repository <span aria-hidden="true">↗</span>
+                              </a>
+                              <span className="project-license">
+                                Licensed under {project.license}
+                              </span>
+                            </div>
+                          </div>
+                        </div>
                       </div>
-                    </details>
+                    </div>
                   ))}
                 </div>
               )}
