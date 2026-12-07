@@ -30,6 +30,15 @@ const nextConfig: NextConfig = {
             },
         },
     },
+    images: {
+        remotePatterns: [
+            {
+                protocol: 'https',
+                hostname: 'http.cat',
+                pathname: '/**',
+            },
+        ],
+    }
 };
 
 export default nextConfig;
