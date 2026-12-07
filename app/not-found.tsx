@@ -7,7 +7,7 @@ function NotFoundPage() {
                 src="https://http.cat/404.jpg"
                 width={800}
                 height={600}
-                alt="Cat"
+                alt="404 not found image, featuring a cat."
                 loading="eager"
             />
         </div>
