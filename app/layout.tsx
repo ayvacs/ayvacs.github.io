@@ -30,21 +30,58 @@ export const metadata: Metadata = {
     icons: {
         icon: [
             {
-                url: "/favicon/favicon-16x16.png",
-                sizes: "16x16",
-                type: "image/png",
+                url: "/favicon/light/favicon.ico",
+                media: "(prefers-color-scheme: light)",
             },
             {
-                url: "/favicon/favicon-32x32.png",
+                url: "/favicon/light/favicon-16x16.png",
+                sizes: "16x16",
+                type: "image/png",
+                media: "(prefers-color-scheme: light)",
+            },
+            {
+                url: "/favicon/light/favicon-32x32.png",
                 sizes: "32x32",
                 type: "image/png",
+                media: "(prefers-color-scheme: light)",
+            },
+            {
+                url: "/favicon/dark/favicon.ico",
+                media: "(prefers-color-scheme: dark)",
+            },
+            {
+                url: "/favicon/dark/favicon-16x16.png",
+                sizes: "16x16",
+                type: "image/png",
+                media: "(prefers-color-scheme: dark)",
+            },
+            {
+                url: "/favicon/dark/favicon-32x32.png",
+                sizes: "32x32",
+                type: "image/png",
+                media: "(prefers-color-scheme: dark)",
             },
         ],
-        apple: "/favicon/apple-touch-icon.png",
+        apple: [
+            {
+                url: "/favicon/light/apple-touch-icon.png",
+                media: "(prefers-color-scheme: light)",
+            },
+            {
+                url: "/favicon/dark/apple-touch-icon.png",
+                media: "(prefers-color-scheme: dark)",
+            },
+        ],
         other: [
             {
                 rel: "manifest",
-                url: "/favicon/site.webmanifest",
+                url: "/favicon/light/site.webmanifest",
+                media: "(prefers-color-scheme: light)",
+            },
+            {
+                rel: "manifest",
+                url: "/favicon/dark/site.webmanifest",
+                media: "(prefers-color-scheme: dark)",
             },
         ],
     },
