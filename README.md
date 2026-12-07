@@ -1,6 +1,6 @@
 <!-- Top banner -->
 <div align="center">
-    <a href="https://ayvacs.com/dex">
+    <a href="https://ayvacs.com/">
         <img
             src="private/hero.png"
             width="100%"
@@ -24,7 +24,6 @@
     src="https://img.shields.io/github/license/ayvacs/ayvacs.github.io">
 
 <!-- Content -->
-
 This is my personal website, written in [Next.js](https://nextjs.org), to showcase my featured projects; it features a GitHub Pages workflow to automatically compile, deploy, and serve to the web on each `git push`.
 
 Node.js is used to manage dependencies and provide convenient building and serving scripts.
