@@ -15,7 +15,7 @@ const sections: Record<"about-me" | "projects" | "research-papers", SectionConte
             "My projects range from websites built with Next.js and Java libraries to Roblox tools and game-jam entries. Across them, I work with TypeScript, Java, JavaScript, Luau, GDScript, and Assembly."
         ]
     },
-    projects: {
+    "projects": {
         label: "projects",
         title: "Projects"
     },
