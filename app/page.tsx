@@ -191,17 +191,21 @@ export default function Home() {
                                   <span aria-hidden="true">↗</span>
                                 </a>
                               )}
-                              <a
-                                className="project-repo-link"
-                                href={project.url}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                              >
-                                View repository <span aria-hidden="true">↗</span>
-                              </a>
-                              <span className="project-license">
-                                Licensed under {project.license}
-                              </span>
+                              {project.url && (
+                                <a
+                                  className="project-repo-link"
+                                  href={project.url}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                >
+                                  View repository <span aria-hidden="true">↗</span>
+                                </a>
+                              )}
+                              {project.license && (
+                                <span className="project-license">
+                                  Licensed under {project.license}
+                                </span>
+                              )}
                             </div>
                           </div>
                         </div>
