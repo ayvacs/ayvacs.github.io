@@ -24,9 +24,6 @@ const spaceMono = Space_Mono({
 // Metadata
 // ==============================
 
-const basePath =
-    process.env.PAGES_EXPORT === "true" ? (process.env.PAGES_BASE_PATH ?? "") : "";
-
 export const metadata: Metadata = {
     title: "ayvacs.com",
     description: "my personal website",
