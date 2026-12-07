@@ -3,8 +3,8 @@ type Project = {
     name: string;
     language: string;
     description: string;
-    url: string;
-    license: string;
+    url?: string;
+    license?: string;
     banner?: string;
     link?: {
         label: string;
@@ -20,7 +20,7 @@ const projects: readonly Project[] = [
         description: "A comprehensive Pokédex built with Next.js and PokéAPI, featuring Pokémon organized by generation. Data is fetched at build time and cached to minimize browser overhead and API requests, keeping information up to date with the latest Pokémon releases.",
         url: "https://github.com/ayvacs/dex",
         license: "the Unlicense",
-        banner: "https://raw.githubusercontent.com/ayvacs/dex/main/public/banner.png",
+        banner: "https://raw.githubusercontent.com/ayvacs/ayvacs.github.io/refs/heads/main/private/banner_cis2170.png",
         link: {
             label: "Open website",
             url: "https://ayvacs.com/dex/"
@@ -51,6 +51,13 @@ const projects: readonly Project[] = [
             label: "Play online",
             url: "https://itch.io/jam/3x3x3-jam/rate/5496165"
         }
+    },
+    {
+        year: 2025,
+        name: "Management & Scheduling Module",
+        language: "Figma",
+        description: "Coursework for the CIS*2170 (User Interface Design) course at the University of Guelph. Led human-centered interface design and empirical usability testing for a mobile volunteer scheduling system. Applied WCAG accessibility standards, engineered exception-state flows, and optimized task pathways to achieve 3-click shift bookings in cross-group think-aloud testing. Engineered fully-functional Figma prototype. Group project.",
+        banner: "http://localhost:3000/Pasted%202026-12-07%20at%2012.04.41%20PM.png"
     },
     {
         year: 2025,
