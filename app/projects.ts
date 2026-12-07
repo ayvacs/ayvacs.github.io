@@ -43,13 +43,13 @@ const projects: readonly Project[] = [
         year: 2026,
         name: "Infinite Express",
         language: "Godot + GDScript",
-        description: "An infinitely long, increasingly difficult train robbery game created for the 2026 3x3x3 Game Jam. Features procedurally generated train cars and characters, a custom three-tone crosshatching shader, synthesized chiptune audio, and escalating gameplay difficulty. Fight through each carriage using WASD and IJKL before the passengers strike!",
+        description: "An infinitely long, increasingly difficult train robbery game created for the 2026 3x3x3 Game Jam; Infinite Express ranked #2 in Polish and #11 overall out of 130 entries! Features procedurally generated train cars and characters, a custom three-tone crosshatching shader, synthesized chiptune audio, and escalating gameplay difficulty. Fight through each carriage using WASD and IJKL before the passengers strike!",
         url: "https://github.com/ayvacs/infinite-express",
         license: "the Unlicense",
         banner: "https://raw.githubusercontent.com/ayvacs/infinite-express/refs/heads/main/branding/gh-banner.png",
         link: {
             label: "Play online",
-            url: "https://ayvacs.itch.io/infinite-express"
+            url: "https://itch.io/jam/3x3x3-jam/rate/5496165"
         }
     },
     {
