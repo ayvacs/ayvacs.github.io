@@ -10,18 +10,10 @@ import sections, { sectionIds, type SectionId } from "./sections";
 
 export default function Home() {
   const [activeSection, setActiveSection] = useState<SectionId>("about-me");
-  const [openProjects, setOpenProjects] = useState<Set<string>>(new Set());
+  const [openProject, setOpenProject] = useState<string | null>(null);
 
   const toggleProject = (name: string) => {
-    setOpenProjects((current) => {
-      const next = new Set(current);
-      if (next.has(name)) {
-        next.delete(name);
-      } else {
-        next.add(name);
-      }
-      return next;
-    });
+    setOpenProject((current) => (current === name ? null : name));
   };
 
   useEffect(() => {
@@ -138,13 +130,13 @@ export default function Home() {
                 <div className="project-list">
                   {projects.map((project) => (
                     <div
-                      className={`project-item${openProjects.has(project.name) ? " is-open" : ""}`}
+                      className={`project-item${openProject === project.name ? " is-open" : ""}`}
                       key={project.name}
                     >
                       <button
                         type="button"
                         className="project-row"
-                        aria-expanded={openProjects.has(project.name)}
+                        aria-expanded={openProject === project.name}
                         aria-controls={`${project.name}-details`}
                         onClick={() => toggleProject(project.name)}
                       >
