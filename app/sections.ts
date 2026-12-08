@@ -1,9 +1,7 @@
 type SectionContent = {
     label: string;
     title: string;
-    eyebrow?: string;
     description?: readonly string[];
-    note?: string;
 };
 
 const sections: Record<"about-me" | "projects" | "research-papers", SectionContent> = {
