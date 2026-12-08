@@ -54,10 +54,10 @@ const projects: readonly Project[] = [
     },
     {
         year: 2025,
-        name: "Management & Scheduling Module",
+        name: "Volunteer Operations and Coordination Platform",
         language: "Figma",
-        description: "Coursework for the CIS*2170 (User Interface Design) course at the University of Guelph. Led human-centered interface design and empirical usability testing for a mobile volunteer scheduling system. Applied WCAG accessibility standards, engineered exception-state flows, and optimized task pathways to achieve 3-click shift bookings in cross-group think-aloud testing. Engineered fully-functional Figma prototype. Group project.",
-        banner: "https://raw.githubusercontent.com/ayvacs/ayvacs.github.io/refs/heads/main/private/banner_cis2170.png",
+        description: "I designed a mobile volunteer scheduling experience for Harvest Hands, making it easier for volunteers to discover, book, and manage shifts in one place. Together with four other groupmates, I created intuitive calendar views, streamlined booking flows, and clear confirmation screens to simplify scheduling and prevent errors. We refined the interface through heuristic evaluations and usability testing, translating user feedback into practical design improvements. Over the course of a semester, we delivered a fully interactive Figma prototype. This was a collaborative group project for CIS*2170 (User Interface Design), University of Guelph.",
+        banner: "portfolio/banners/cis2170.png",
     },
     {
         year: 2025,
