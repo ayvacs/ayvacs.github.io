@@ -157,16 +157,23 @@ export default function Home() {
                         <div className="project-details-inner">
                           <div className="project-details">
                             {project.banner && (
-                              <Image
-                                className="project-banner"
-                                src={project.banner}
-                                alt={`${project.name} banner image`}
-                                width={1200}
-                                height={400}
-                                loading="eager"
-                                fetchPriority="low"
-                                unoptimized
-                              />
+                              <a
+                                target="_blank"
+                                href={project.link && project.link.url
+                                  ? project.link.url
+                                  : project.url}
+                              >{/* if custom link exists, use it; otherwise use git repo link */}
+                                <Image
+                                  className="project-banner"
+                                  src={project.banner}
+                                  alt={`${project.name} banner image`}
+                                  width={1200}
+                                  height={400}
+                                  loading="eager"
+                                  fetchPriority="low"
+                                  unoptimized
+                                />
+                              </a>
                             )}
                             <p className="project-description">
                               {project.description}
