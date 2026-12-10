@@ -10,7 +10,7 @@ type SidebarProps = {
 export default function Sidebar({ activeSection }: SidebarProps) {
     return (
         <aside className="sidebar">
-            <a className="wordmark" href="#projects" aria-label="ayvacs home">
+            <a className="wordmark" href="#about-me" aria-label="ayvacs home">
                 ayvacs<span>.</span>
             </a>
 
