@@ -4,7 +4,7 @@ type SectionContent = {
     description?: readonly string[];
 };
 
-const sections: Record<"about-me" | "projects" | "research-papers", SectionContent> = {
+const sections: Record<string, SectionContent> = {
     "about-me": {
         label: "about me",
         title: "hello, i'm ayvacs",
