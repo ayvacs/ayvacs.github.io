@@ -8,7 +8,7 @@ import Sidebar from "./components/Sidebar";
 import sections, { sectionIds, type SectionId } from "./sections";
 
 export default function Home() {
-    const [activeSection, setActiveSection] = useState<SectionId>("about-me");
+    const [activeSection, setActiveSection] = useState<SectionId>("projects");
 
     useEffect(() => {
         const observer = new IntersectionObserver(
@@ -50,26 +50,21 @@ export default function Home() {
                             className={`intro-panel${isListingSection ? " projects-panel" : ""}`}
                             id={id}
                             key={id}
-                            aria-labelledby={`${id}-heading`}
+                            aria-label={id === "projects" ? section.title : undefined}
+                            aria-labelledby={id === "projects" ? undefined : `${id}-heading`}
                         >
-                            <div
-                                className={`intro-copy${isListingSection ? " projects-intro" : ""}`}
-                            >
-                                {/* Header */ }
-                                {/* About Me has a one-level bigger header */}
-                                {id === "about-me" ? (
-                                    <h1 id={`${id}-heading`}>{section.title}</h1>
-                                ) : (
+                            {id !== "projects" && (
+                                <div
+                                    className={`intro-copy${isListingSection ? " projects-intro" : ""}`}
+                                >
                                     <h2 id={`${id}-heading`}>{section.title}</h2>
-                                )}
-                                
-                                {/* Description */}
-                                {section.description?.map((paragraph, index) => (
-                                    <p className="intro-description" key={index}>
-                                        {paragraph}
-                                    </p>
-                                ))}
-                            </div>
+                                    {section.description?.map((paragraph, index) => (
+                                        <p className="intro-description" key={index}>
+                                            {paragraph}
+                                        </p>
+                                    ))}
+                                </div>
+                            )}
 
                             {id === "projects" && <ProjectsList />}
                             {id === "research-papers" && <PapersList />}

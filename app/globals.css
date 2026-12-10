@@ -155,15 +155,12 @@ a:focus-visible,
 }
 
 .wordmark {
-  position: absolute;
-  top: 48px;
-  left: 50%;
+  margin-bottom: 16px;
   color: inherit;
-  font-size: 24px;
+  font-size: clamp(24px, 2.4vw, 36px);
   font-weight: 600;
   letter-spacing: -1.5px;
   text-decoration: none;
-  transform: translateX(-50%);
 }
 
 .wordmark span {
@@ -593,7 +590,7 @@ a:focus-visible,
     position: static;
     align-self: flex-start;
     margin: 0 0 20px;
-    transform: none;
+    font-size: 16px;
   }
 
   .site-nav {
