@@ -83,6 +83,20 @@ body {
   color: var(--color-foreground);
 }
 
+.page-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: var(--color-sidebar);
+  opacity: 1;
+  transition: opacity 400ms ease;
+}
+
+.page-loader.is-loaded {
+  opacity: 0;
+  pointer-events: none;
+}
+
 .not-found-page {
   display: flex;
   width: 100%;

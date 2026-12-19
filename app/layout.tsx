@@ -9,6 +9,7 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { Space_Mono } from "next/font/google";
+import PageLoader from "./components/PageLoader";
 import "./globals.css";
 
 
@@ -99,7 +100,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             lang="en"
             className={`${spaceMono.className} h-full antialiased`}
         >
-            <body className="min-h-full flex flex-col">{children}</body>
+            <body className="min-h-full flex flex-col">
+                <PageLoader />
+                {children}
+            </body>
         </html>
     );
 }
